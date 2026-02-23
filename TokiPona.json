@@ -1,0 +1,17 @@
+{
+	"id": "toki",
+	"name": "Balatro in Toki Pona",
+	"author": ["sushii64"],
+	"description": "Adds two Toki Pona languages to Balatro!",
+	"prefix": "toki",
+	"main_file": "main.lua",
+	"priority": 0,
+	"badge_colour": "ac5dcf",
+	"badge_text_colour": "ffffff",
+	"display_name": "Toki Pona",
+	"version": "1.0.0",
+	"dependencies": [
+		"Steamodded (>=1.*)",
+		"Lovely (>=0.6)"
+	]
+}

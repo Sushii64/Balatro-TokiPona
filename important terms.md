@@ -1,0 +1,51 @@
+- Balatro: musi Palaso
+
+- Card: lipu
+    - Joker: 
+        - Edition: 
+            - Base: 
+            - Foil: 
+            - Holographic: 
+            - Polychrome: 
+            - Negative: 
+    - Planet Card: 
+    - Tarot Card: 
+    - Spectral Card: 
+    - Enhanced Card: 
+        - Bonus Card: 
+        - Mult Card: 
+        - Wild Card: 
+        - Glass Card: 
+        - Steel Card: 
+        - Stone Card: 
+        - Gold Card: 
+        - Lucky Card: 
+- Chips: 
+- Mult: 
+- Round: 
+- Blind: 
+    - Boss Blind: 
+- Ante: 
+- Booster Pack: kulupu lipu
+- Deck: 
+- Seal: poki 
+    - Red Seal: poki loje
+    - Blue Seal: poki laso
+    - Gold Seal: poki mani
+    - Purple Seal: poki pimeja
+- Voucher: 
+- Tag: 
+
+- Rank: nanpa
+    - use toki pona for the numbers OR use the existing numbers?
+    - Jack: 
+    - Queen: meli lawa
+    - King: mije lawa
+    - Ace: 
+- Suit: 
+    - Diamonds: 
+    - Hearts: 
+    - Spades: 
+    - Clubs: 
+    
+    
